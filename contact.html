@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-Nous | CodeForge Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        .contact-content { padding: 40px 0; }
+        .contact-form { max-width: 600px; margin: 30px auto; padding: 20px; background: rgba(255,255,255,0.9); border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .contact-form label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form textarea { resize: vertical; height: 150px; }
+        .contact-form button {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: background 0.3s;
+        }
+        .contact-form button:hover { background: #0056b3; }
+
+        .contact-info { text-align: center; margin-top: 40px; }
+        .contact-info p { margin-bottom: 10px; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>CodeForge Academy</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="courses.html">Formations</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contact-content">
+        <div class="container">
+            <h2 class="section-title">Prêt à Forger Votre Futur ? Contactez-Nous !</h2>
+
+            <p style="text-align: center;">Que vous ayez des questions sur les programmes, les modalités d'inscription, ou le format en ligne, notre équipe est là pour vous répondre.</p>
+
+            <div class="contact-form">
+                <form action="YOUR_FORM_SUBMISSION_ENDPOINT" method="POST">
+                    <label for="name">Votre Nom Complet</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Votre Adresse Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Sujet</label>
+                    <input type="text" id="subject" name="subject" required>
+                    
+                    <label for="message">Votre Message</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Envoyer le Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3>Informations Directes</h3>
+                <p><strong>Email :</strong> <a href="mailto:academycodeforge@gmail.com">academycodeforge@gmail.com</a></p>
+                <p><strong>Localisation :</strong> École 100% En Ligne </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CodeForge Academy. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="contact.html">Demande d'informations</a> |
+                <a href="#">Politique de Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

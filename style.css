@@ -1,0 +1,273 @@
+/* -------------------- VARIABLES ET RÉINITIALISATION DE BASE -------------------- */
+:root {
+    --primary-color: #007bff; /* Bleu Tech */
+    --secondary-color: #333; 
+    --light-bg: #f4f4f9; 
+    --dark-bg: #1a1a2e; /* Arrière-plan plus foncé et moderne */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--secondary-color);
+    /* Image de fond subtile sur tout le site (texture tech) */
+    background-color: #f0f2f5;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-attachment: fixed;
+    background-size: cover;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.section-title {
+    text-align: center;
+    padding: 30px 0 20px;
+    font-size: 2em;
+    color: var(--primary-color);
+}
+
+/* -------------------- EN-TÊTE (HEADER) -------------------- */
+.header {
+    background: var(--dark-bg);
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 1.5em;
+    letter-spacing: 1px;
+}
+
+.header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s ease, transform 0.1s;
+}
+
+.header nav ul li a:hover,
+.header nav ul li a.active {
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    transform: translateY(-2px); 
+}
+
+/* -------------------- BANNIÈRE (HERO) AVEC NOUVELLE IMAGE -------------------- */
+.hero {
+    /* Image de fond tech/cyber sombre */
+    background: linear-gradient(rgba(26, 26, 46, 0.8), rgba(26, 26, 46, 0.7)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+    animation: slideDown 1s ease-out; 
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+/* -------------------- BOUTONS (CTA) -------------------- */
+.cta-button, .cta-secondary {
+    display: inline-block;
+    background: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.cta-button:hover, .cta-secondary:hover {
+    background: #0056b3;
+    transform: scale(1.05); 
+}
+
+.cta-secondary {
+    background: var(--secondary-color);
+    margin-top: 20px;
+}
+
+/* -------------------- SECTION DOMAINES (FEATURES) -------------------- */
+.features {
+    padding: 40px 0;
+    /* Fond transparent pour laisser voir le body bg légèrement */
+    background: transparent; 
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-item {
+    flex: 1;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.feature-item:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.feature-item .icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.feature-item h4 {
+    margin-bottom: 10px;
+}
+
+.feature-item .link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+/* -------------------- SECTION POURQUOI NOUS CHOISIR (WHY-US) -------------------- */
+.why-us {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.why-us ul {
+    list-style: none;
+    margin-top: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.why-us ul li {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: background 0.3s ease; 
+}
+
+.why-us ul li:hover {
+    background: #f1f1f1;
+}
+
+
+/* -------------------- PIED DE PAGE (FOOTER) -------------------- */
+footer {
+    background: var(--dark-bg);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: var(--primary-color);
+}
+
+
+/* -------------------- MEDIA QUERIES (ADAPTATION MOBILE) -------------------- */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+
+    .header nav {
+        margin-top: 10px;
+    }
+
+    .header nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header nav ul li a {
+        padding: 5px 10px;
+    }
+
+    .hero h2 {
+        font-size: 2.5em;
+    }
+
+    .feature-grid {
+        flex-direction: column;
+    }
+
+    .feature-item {
+        margin-bottom: 20px;
+    }
+}

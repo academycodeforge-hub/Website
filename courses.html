@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Formations | CodeForge Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        .main-content { padding: 40px 0; }
+        .course-section { margin-bottom: 50px; padding: 30px; border-left: 5px solid var(--primary-color); background: rgba(255, 255, 255, 0.9); border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .course-section h3 { margin-top: 0; color: var(--primary-color); }
+        .course-section ul { list-style: disc; margin-left: 20px; padding-left: 0; }
+        .course-section ul li { margin-bottom: 8px; }
+        .course-details { display: flex; justify-content: space-between; margin-bottom: 15px; font-weight: bold; }
+        @media (max-width: 768px) {
+            .course-details { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>CodeForge Academy</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="courses.html" class="active">Formations</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="main-content">
+        <div class="container">
+            <h2 class="section-title">Catalogue de Formations 100% En Ligne</h2>
+
+            <div id="web" class="course-section">
+                <h3>🌐 Développement Web (Full Stack)</h3>
+                <p>Une formation complète et intégrée pour concevoir, coder et déployer des applications web de bout en bout, sans barrière artificielle entre les technologies.</p>
+                <div class="course-details">
+                    <span>Format : 100% En Ligne & Flexible</span>
+                    <span>Durée Estimée : 6 à 9 mois</span>
+                    <span>Pré-requis : Aucun</span>
+                </div>
+                <h4>Modules Clés :</h4>
+                <ul>
+                    <li><strong>Architecture Web Globale :</strong> Compréhension du flux de données complet (Client-Serveur-Base de données).</li>
+                    <li><strong>Stack Technologique Unifiée :</strong> Maîtrise conjointe du HTML5, CSS3, JavaScript (ES6+), React/Vue.js et Node.js/Python.</li>
+                    <li><strong>Gestion des Données :</strong> Conception et manipulation de bases de données SQL et NoSQL intégrées aux applications.</li>
+                    <li><strong>DevOps & Déploiement :</strong> Versioning avec Git et mise en production sur le Cloud (CI/CD).</li>
+                </ul>
+                <a href="contact.html" class="cta-button">S'inscrire à la formation Web</a>
+            </div>
+
+            <div id="ai" class="course-section">
+                <h3>🧠 Intelligence Artificielle & Machine Learning</h3>
+                <p>Maîtrisez les algorithmes d'apprentissage et la science des données pour transformer l'information en innovation.</p>
+                <div class="course-details">
+                    <span>Format : Classes Virtuelles et Projets</span>
+                    <span>Durée Estimée : 4 à 6 mois</span>
+                    <span>Pré-requis : Bases en mathématiques et programmation</span>
+                </div>
+                <h4>Modules Clés :</h4>
+                <ul>
+                    <li><strong>Fondations :</strong> Python pour la Data Science (Pandas, NumPy).</li>
+                    <li><strong>Machine Learning :</strong> Algorithmes supervisés et non supervisés.</li>
+                    <li><strong>Deep Learning :</strong> Réseaux neuronaux, TensorFlow et PyTorch.</li>
+                    <li><strong>Projets Appliqués :</strong> NLP et Vision par ordinateur.</li>
+                </ul>
+                <a href="contact.html" class="cta-button">S'inscrire à la formation IA</a>
+            </div>
+
+            <div id="security" class="course-section">
+                <h3>🔒 Cybersécurité & Gouvernance</h3>
+                <p>Une approche complète allant des fondamentaux techniques à la stratégie de défense et la conformité.</p>
+                <div class="course-details">
+                    <span>Format : Laboratoires Pratiques</span>
+                    <span>Durée Estimée : 5 mois</span>
+                    <span>Pré-requis : Connaissances de base en informatique</span>
+                </div>
+                <h4>Modules Clés :</h4>
+                <ul>
+                    <li><strong>Les Bases & Network Fundamentals :</strong> TCP/IP, modèles OSI, protocoles et architecture réseaux.</li>
+                    <li><strong>Cryptographie :</strong> Chiffrement symétrique/asymétrique, hachage et PKI.</li>
+                    <li><strong>Intro au Red Teaming :</strong> Techniques d'attaque éthique, scan de vulnérabilités et exploitation.</li>
+                    <li><strong>Blue Teaming :</strong> Défense, surveillance (SIEM), et réponse aux incidents.</li>
+                    <li><strong>GRC :</strong> Gouvernance, Risques et Conformité (Normes ISO, RGPD).</li>
+                </ul>
+                <a href="contact.html" class="cta-button">S'inscrire à la formation Cybersécurité</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CodeForge Academy. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="contact.html">Demande d'informations</a> |
+                <a href="#">Politique de Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
